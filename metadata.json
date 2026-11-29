@@ -1,0 +1,6 @@
+{
+  "name": "Secure3 System",
+  "description": "Local-first cybersecurity suite featuring AES-256-GCM text and image encryption, a safe scoped keyboard activity tester, security documentation, and an optional Gemini learning assistant.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
